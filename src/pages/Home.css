@@ -1,0 +1,38 @@
+.container-home{ 
+    display: flex;
+    justify-content: center;
+}
+
+
+.home-item{
+    background-color: white;
+    border-radius: 10px;
+    margin-top: 70px;
+    height: 220px;
+    width: 80%;
+}
+
+.title-home{
+    margin-top: 20px;
+    margin-left: 20px;
+}
+
+.text{
+    margin-top: 15px;
+    margin-left: 20px;
+}
+
+.text-description{
+    margin-top: 15px;
+    margin-left: 20px;
+    margin-bottom: 40px;
+}
+
+.showBtn{
+    text-decoration: none;
+    color: white;
+    padding: 10px;
+    background-color: rgb(82, 137, 255);
+    margin-left: 20px;
+    border-radius: 10px;
+}

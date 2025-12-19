@@ -1,0 +1,47 @@
+.container-books{
+    display: flex;
+    justify-content: center;
+    width: 90%;
+    margin: 25px auto 0;
+}
+
+.item-books{
+    border-radius: 5px;
+    background-color: white;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.flex-books{
+    width: 90%;
+}
+
+.title-books{
+    margin-top: 30px;
+    margin-bottom: 50px;
+}
+
+.container-filter{
+    width: 100%;
+    display: flex;
+    height: 50px;
+    background-color: rgb(243, 243, 243);
+    margin-bottom: 30px;
+}
+
+.text-filter{
+    margin-top: 18px;
+    margin-left: 10px;
+    margin-right: 20px;
+}
+
+.select-filter{
+    height: 30px;
+    margin-top: 12px;
+}
+
+.item-crads{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+}

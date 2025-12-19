@@ -1,0 +1,60 @@
+.container-addBook{
+    display: flex;
+    justify-content: center;
+    width: 90%;
+    margin: 25px auto 0;
+    height: 550px;
+}
+
+.item-add{
+    background-color: white;
+    border-radius: 5px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.title-add{
+    margin-top: 20px;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.flex-add p{
+    margin-bottom: 5px;
+}
+
+.flex-add input,textarea,select{
+    margin-bottom: 20px;
+}
+
+.flex-add input,textarea {
+    padding: 5px;
+    width: 350px;
+}
+
+.addBookBtn{
+    display: block;
+    text-decoration: none;
+    color: #fff;
+    background-color: rgb(12, 166, 255);
+    text-align: center;
+    width: 200px;
+    border-radius: 10px;
+    height: 30px;
+    padding-top: 5px;
+    margin-top: 25px;
+}
+
+.item-addBook{
+    display: flex;
+}
+.genre-add {
+    width: 170px;
+    margin-right: 10px;
+    padding: 5px;
+}
+
+.flex-add .year-add{
+    width: 170px;
+}

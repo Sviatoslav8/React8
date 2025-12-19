@@ -1,0 +1,71 @@
+.container-card{
+    width: 250px;
+    height: 420px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    margin: 0 auto 20px;
+    box-shadow: 4px 4px 4px 4px gray;
+}
+
+.img-card{
+    width: 70%;
+    height: 250px;
+    margin-bottom: 20px;
+    
+}
+.container-img{
+    border-radius: 5px;
+    width: 100%;
+    background-color: rgb(233, 233, 233);
+    text-align: center;
+    height: 250px;
+}
+.title-card{
+    margin-bottom: 10px;
+}
+
+.author-card{
+    margin-bottom: 15px;
+}
+
+.item-card{
+    margin-left: 10px;
+    display: flex;
+    margin-bottom: 25px;
+}
+
+.genre-card{
+    margin-right: 10px;
+}
+
+.more-info-btn{
+    text-decoration: none;
+    color: rgb(31, 91, 255);
+}
+
+.title-card{
+    margin-top: 15px;
+    margin-left: 10px;
+}
+
+.author-card{
+    margin-left: 10px;
+}
+
+.genre-card{
+    width: 85px;
+    height: 30px;
+    background-color: rgb(60, 138, 255);
+    color: #fff;
+    border-radius: 15px;
+    padding-top: 5px;
+    text-align: center;
+}
+
+.year-card{
+    margin-top: 7px;
+}
+
+.more-info-btn{
+    margin-left: 10px;
+}

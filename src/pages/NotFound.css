@@ -1,0 +1,22 @@
+.container-notFound{
+    display: flex;
+    justify-content: center;
+}
+
+.item-notFound{
+    background-color: white;
+    border-radius: 10px;
+    margin-top: 70px;
+    height: 120px;
+    width: 80%;
+}
+
+.title-notFound{
+    margin-top: 20px;
+    margin-left: 20px;
+    margin-bottom: 40px;
+}
+
+.notFoundBtn{
+    margin-left: 20px;
+}
